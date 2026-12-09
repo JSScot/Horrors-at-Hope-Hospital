@@ -95,10 +95,11 @@ function setup() {
 
   
 //start button
-  start = new Sprite(startB,width/2,height/2+140,120,50,"s")
   startB.resize(150,100)
+  start = new Sprite(width/2,height/2+140,150,100,"s")
+  start.image = startB
   start.text = "Begin"
-  start.textSize="20"
+  start.textSize=20
   
   //people
   
